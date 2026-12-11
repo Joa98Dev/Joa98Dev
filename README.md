@@ -1,62 +1,107 @@
-# Hello World! 👋
+`<div align="center">
+  <img src="assets/retro-modern-banner.svg" alt="Joa98" width="100%">
 
-I'm Joaquín. I am a video game and software developer passionate about performance optimization, native software, and crafting digital environments.
+  <br>
 
----
+  <h3>Software developer · Game development · Open source</h3>
 
-## 🛠️ Tech Stack & Tools
+  <p>
+    I enjoy building useful software, experimenting with code<br>
+    and bringing interactive ideas to life.
+  </p>
 
-### 💻 Programming Languages & Low-Level Development
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### 🎮 Engines, Multimedia & Graphics Libraries
-![SDL3](https://img.shields.io/badge/SDL3-00599C?style=for-the-badge&logo=sdl&logoColor=white)
-![Raylib](https://img.shields.io/badge/Raylib-000000?style=for-the-badge&logo=raylib&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot_Engine-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
-![wxWidgets](https://img.shields.io/badge/wxWidgets-00427B?style=for-the-badge&logo=wxwidgets&logoColor=white)
-
-### 🌐 Web Development (Frontend & Backend)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-
-### 🎨 Design, Assets & Utilities
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
-![Imgtool](https://img.shields.io/badge/Imgtool-4A4A4A?style=for-the-badge&logo=image&logoColor=white)
-![GIMP](https://img.shields.io/badge/GIMP-5C5543?style=for-the-badge&logo=gimp&logoColor=white)
-![Inkscape](https://img.shields.io/badge/Inkscape-000000?style=for-the-badge&logo=inkscape&logoColor=white)
-
-### ⚙️ Environment & Operating Systems
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+  <p>
+    <a href="#about">About</a> &nbsp;·&nbsp;
+    <a href="#toolbox">Toolbox</a> &nbsp;·&nbsp;
+    <a href="#projects">Projects</a> &nbsp;·&nbsp;
+    <a href="#activity">Activity</a>
+  </p>
+</div>
 
 ---
 
-## 🌱 Currently Learning & Improving
+## <img src="https://img.shields.io/badge/01-ABOUT-26352D?style=flat-square&labelColor=141918&color=26352D" alt="01 About">
 
-Deepening my knowledge in advanced low-level concepts, multimedia APIs, and software architecture:
-- 📚 Studying internal structures, memory management, and optimization in **C/C++**.
-- 🎮 Exploring **SDL** for native graphics handling, audio, and cross-platform portability.
+<a id="about"></a>
+
+Hey! I'm **Joaquin** — a software and game developer interested in native applications, programming fundamentals, and creative tools.
+
+I like understanding how things work under the hood, keeping projects modular, and turning ideas into practical software.
+
+- Currently exploring **C/C++**, software architecture, and multimedia and embedded development.
+- Interested in **Linux**, open-source software, and cross-platform applications.
+- Always experimenting with small tools, game systems, and new ideas.
+
+## <img src="https://img.shields.io/badge/02-TOOLBOX-26352D?style=flat-square&labelColor=141918&color=26352D" alt="02 Toolbox">
+
+<a id="toolbox"></a>
+
+<div align="center">
+  <p><strong>Languages</strong></p>
+  <img src="https://skillicons.dev/icons?i=cpp,c,python&theme=dark" alt="C, C++, C# and Python">
+  <br><br>
+  <p><strong>Libraries &amp; tools</strong></p>
+  <img src="https://skillicons.dev/icons?i=raylib,cmake,git,github,linux,neovim,blender&theme=dark" alt="Raylib, CMake, Git, GitHub, Linux,SDL3, Neovim and Blender">
+</div>
+
+## <img src="https://img.shields.io/badge/03-SELECTED_PROJECTS-26352D?style=flat-square&labelColor=141918&color=26352D" alt="03 Selected projects">
+
+<a id="projects"></a>
+
+A few things I've been working on:
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Joa98Dev/prodf">ProDF</a></h3>
+      <p>A desktop toolkit for managing, converting, and working with PDF files. Designed with an offline-first approach.</p>
+      <img src="https://img.shields.io/badge/Python-26352D?style=flat-square&logo=python&logoColor=83A995">
+      <img src="https://img.shields.io/badge/CustomTkinter-26352D?style=flat-square&logo=python&logoColor=83A995">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Joa98Dev/pytube-downloader">PyTube Downloader</a></h3>
+      <p>A desktop application for downloading online video and audio, with format and quality options.</p>
+      <img src="https://img.shields.io/badge/Python-26352D?style=flat-square&logo=python&logoColor=83A995">
+      <img src="https://img.shields.io/badge/yt--dlp-26352D?style=flat-square&logo=youtube&logoColor=83A995">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Joa98Dev/qrcode-generator-reader-app">QR Code Generator &amp; Reader</a></h3>
+      <p>A small desktop utility to generate QR codes from input data and read existing QR codes.</p>
+      <img src="https://img.shields.io/badge/Python-26352D?style=flat-square&logo=python&logoColor=83A995">
+    </td>
+    <td width="50%" valign="top">
+      <h3>Game development experiments</h3>
+      <p>Small experiments with C++, Raylib, dialogue systems, game loops, and reusable gameplay components.</p>
+      <img src="https://img.shields.io/badge/C%2B%2B-26352D?style=flat-square&logo=cplusplus&logoColor=83A995">
+      <img src="https://img.shields.io/badge/Raylib-26352D?style=flat-square&logoColor=83A995">
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://github.com/Joa98Dev?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20all%20repositories-26352D?style=for-the-badge&logo=github&logoColor=83A995" alt="Explore all repositories">
+  </a>
+</div>
+
+## <img src="https://img.shields.io/badge/04-GITHUB_ACTIVITY-26352D?style=flat-square&labelColor=141918&color=26352D" alt="04 GitHub activity">
+
+<a id="activity"></a>
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Joa98Dev&show_icons=true&hide_border=true&bg_color=141918&title_color=83A995&text_color=C3CEC5&icon_color=83A995&ring_color=83A995" alt="Joa98Dev GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joa98Dev&layout=compact&hide_border=true&bg_color=141918&title_color=83A995&text_color=C3CEC5" alt="Most used languages">
+</div>
 
 ---
 
-## 📂 Featured Projects
+<div align="center">
+  <p><strong>Thanks for stopping by!</strong></p>
+  <p>Made with curiosity, coffee, and a terminal.</p>
+  <a href="https://github.com/Joa98Dev">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Joa98Dev?tab=repositories">Repositories</a>
+</div>
 
-Here is a look at some of my software developments and personal initiatives:
-
-* 🎮 **Dialogue System** — A flexible, modular visual novel-style dialogue system built in C++ using the Raylib library. 
-* 📄 **ProDF** — A versatil, simple and powerful tool for managing and converting PDFs. 
-* 📥 **PyTube Downloader** — Interactive Python-based tool for downloading multimedia content.
-* 🔐 **Password Generator App** — Utility focused on the secure generation of credentials.
-* 🌐 **Web Browser** — A lightweight, customized web browser.
-* 📱 **QR Code Generator & Reader App** — Desktop utility for managing QR codes.
-* 📻 **Music Station** — Digital music streaming or playback application.
-
----
