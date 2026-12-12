@@ -69,7 +69,7 @@ A few things I've been working on:
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Joa98Dev/dialogue-system">Dialogue System</a></h3>
       <p>A modular dialogue system that uses JSON to load and structure dialogue data.</p>
-      <img src="https://img.shields.io/badge/Cpp-26352D?style=flat-square&logo=cplusplus&logoColor=83A995">
+      <img src="https://img.shields.io/badge/C%2B%2B-26352D?style=flat-square&logo=cplusplus&logoColor=83A995">
       <img src="https://img.shields.io/badge/Raylib-26352D?style=flat-square&logoColor=83A995">
     </td>
     <td width="50%" valign="top">
