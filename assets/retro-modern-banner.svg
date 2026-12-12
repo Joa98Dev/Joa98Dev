@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1200"
+   height="340"
+   viewBox="0 0 1200 340"
+   fill="none"
+   version="1.1"
+   id="svg17"
+   sodipodi:docname="retro-modern-banner.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview17"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.4841667"
+     inkscape:cx="770.80292"
+     inkscape:cy="160.35935"
+     inkscape:window-width="1920"
+     inkscape:window-height="1052"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg17" />
+  <defs
+     id="defs4">
+    <linearGradient
+       id="bg"
+       x1="0"
+       y1="0"
+       x2="1200"
+       y2="340"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#141918"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#202925"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="screen"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         stop-color="#26382F"
+         id="stop3" />
+      <stop
+         offset="1"
+         stop-color="#17231D"
+         id="stop4" />
+    </linearGradient>
+    <pattern
+       id="grid"
+       width="32"
+       height="32"
+       patternUnits="userSpaceOnUse">
+      <path
+         d="M32 0H0V32"
+         stroke="#8AB49A"
+         stroke-opacity=".07"
+         stroke-width="1"
+         id="path4" />
+    </pattern>
+  </defs>
+  <rect
+     width="1200"
+     height="340"
+     rx="22"
+     fill="url(#bg)"
+     id="rect4" />
+  <rect
+     width="1200"
+     height="340"
+     rx="22"
+     fill="url(#grid)"
+     id="rect5" />
+  <circle
+     cx="1010"
+     cy="80"
+     r="180"
+     fill="#83A995"
+     fill-opacity=".06"
+     id="circle5" />
+  <circle
+     cx="1080"
+     cy="260"
+     r="130"
+     fill="#83A995"
+     fill-opacity=".04"
+     id="circle6" />
+  <g
+     transform="translate(760 54)"
+     id="g13">
+    <rect
+       x="0"
+       y="0"
+       width="350"
+       height="214"
+       rx="16"
+       fill="#0D1210"
+       stroke="#53685B"
+       stroke-width="3"
+       id="rect6" />
+    <rect
+       x="17"
+       y="17"
+       width="316"
+       height="174"
+       rx="9"
+       fill="url(#screen)"
+       stroke="#34483B"
+       id="rect7" />
+    <path
+       d="M34 49H316"
+       stroke="#52685A"
+       stroke-opacity=".7"
+       id="path7" />
+    <circle
+       cx="286.33014"
+       cy="33"
+       r="4"
+       fill="#83a995"
+       id="circle7" />
+    <circle
+       cx="301.33014"
+       cy="33"
+       r="4"
+       fill="#65786b"
+       id="circle8" />
+    <circle
+       cx="316.33014"
+       cy="33"
+       r="4"
+       fill="#65786b"
+       id="circle9" />
+    <g
+       font-family="monospace"
+       font-size="13"
+       fill="#A9C7B2"
+       id="g12">
+      <text
+         x="37"
+         y="78"
+         id="text9">$ whoami</text>
+      <text
+         x="37"
+         y="104"
+         fill="#E0E9E1"
+         id="text10">Joa98Dev</text>
+      <text
+         x="37"
+         y="136"
+         id="text11">$ build --something-cool</text>
+      <text
+         x="37"
+         y="163"
+         fill="#83A995"
+         id="text12">[ OK ] ready to create_</text>
+    </g>
+    <path
+       d="M112 214H238L258 246H92L112 214Z"
+       fill="#303C34"
+       stroke="#53685B"
+       stroke-width="2"
+       id="path12" />
+    <rect
+       x="65"
+       y="246"
+       width="220"
+       height="12"
+       rx="6"
+       fill="#3B4A40"
+       id="rect12" />
+    <rect
+       x="142"
+       y="250"
+       width="66"
+       height="4"
+       rx="2"
+       fill="#83A995"
+       fill-opacity=".7"
+       id="rect13" />
+  </g>
+  <g
+     font-family="Arial, Helvetica, sans-serif"
+     id="g16">
+    <text
+       x="76"
+       y="92"
+       fill="#8ab49a"
+       font-size="15px"
+       font-weight="700"
+       letter-spacing="4"
+       id="text13">DEVELOPER</text>
+    <text
+       x="72"
+       y="166"
+       fill="#E4EAE4"
+       font-size="58"
+       font-weight="700"
+       letter-spacing="-2"
+       id="text14">Joa98Dev</text>
+    <text
+       x="76"
+       y="207"
+       fill="#a8b7ac"
+       font-size="23px"
+       id="text15">Software, games &amp; creative coding.</text>
+    <rect
+       x="76"
+       y="245.6665"
+       width="240.03062"
+       height="2.667007"
+       rx="1.3335035"
+       fill="#83a995"
+       fill-opacity="0.75"
+       id="rect15"
+       style="stroke-width:1.3335" />
+    <text
+       x="76"
+       y="275"
+       fill="#718579"
+       font-family="monospace"
+       font-size="13px"
+       letter-spacing="2"
+       id="text16">C / C++ / PYTHON / LINUX</text>
+  </g>
+  <text
+     x="1122"
+     y="310"
+     fill="#718579"
+     font-family="monospace"
+     font-size="10"
+     text-anchor="end"
+     id="text17">EST. IN CURIOSITY</text>
+</svg>
