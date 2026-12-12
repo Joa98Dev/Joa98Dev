@@ -38,7 +38,7 @@ I like understanding how things work under the hood, keeping projects modular, a
 
 <div align="center">
   <p><strong>Languages</strong></p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,python&theme=dark" alt="C, C++, C# and Python">
+  <img src="https://skillicons.dev/icons?i=c,cpp,c#,python&theme=dark" alt="C, C++, C# and Python">
   <br><br>
   <p><strong>Libraries &amp; tools</strong></p>
   <img src="https://skillicons.dev/icons?i=raylib,cmake,git,github,linux,neovim,blender&theme=dark" alt="Raylib, CMake, Git, GitHub, Linux,SDL3, Neovim and Blender">
