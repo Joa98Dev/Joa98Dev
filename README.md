@@ -38,10 +38,10 @@ I like understanding how things work under the hood, keeping projects modular, a
 
 <div align="center">
   <p><strong>Languages</strong></p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,csharp,python&theme=dark" alt="C, C++, C# and Python">
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,python&theme=dark" alt="C, C++, C# and Python">
   <br><br>
   <p><strong>Libraries &amp; tools</strong></p>
-  <img src="https://skillicons.dev/icons?i=raylib,cmake,git,github,linux,neovim,blender&theme=dark" alt="Raylib, CMake, Git, GitHub, Linux,SDL3, Neovim and Blender">
+  <img src="https://skillicons.dev/icons?i=django,flask,cmake,git,github,linux,neovim,godot,blender&theme=dark" alt="Raylib, CMake, Git, GitHub, Linux,SDL3, Neovim and Blender">
 </div>
 
 ## <img src="https://img.shields.io/badge/03-SELECTED_PROJECTS-26352D?style=flat-square&labelColor=141918&color=26352D" alt="03 Selected projects">
@@ -67,9 +67,10 @@ A few things I've been working on:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Joa98Dev/qrcode-generator-reader-app">QR Code Generator &amp; Reader</a></h3>
-      <p>A small desktop utility to generate QR codes from input data and read existing QR codes.</p>
-      <img src="https://img.shields.io/badge/Python-26352D?style=flat-square&logo=python&logoColor=83A995">
+      <h3><a href="https://github.com/Joa98Dev/dialogue-system">Dialogue System</a></h3>
+      <p>A modular dialogue system that uses JSON to load and structure dialogue data.</p>
+      <img src="https://img.shields.io/badge/Cpp-26352D?style=flat-square&logo=cplusplus&logoColor=83A995">
+      <img src="https://img.shields.io/badge/Raylib-26352D?style=flat-square&logoColor=83A995">
     </td>
     <td width="50%" valign="top">
       <h3>Game development experiments</h3>
